@@ -24,8 +24,7 @@ pip install -r requirements.txt
 ## Clone repository
 
 ```
-git clone https://github.com/Kenounouh/Many-Body-Neural-Network-Wavefunction-for-a-Non-Hermitian-Ising-Chain.git
-cd Many-Body-Neural-Network-Wavefunction-for-a-Non-Hermitian-Ising-Chain
+https://github.com/Kenounouh/Exactly_positive_POVM_TDVP.git
 ```
 
 ## Run
