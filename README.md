@@ -17,7 +17,7 @@ To learn more about this approach, you can check out our paper on : [...]; ArXiv
 
 For further questions or inquiries, please feel free to send an email to lavoisier.wahkenounouh@mpl.mpg.de, egarc093@uottawa.ca. We are looking forward to future contributions.
 ## Dependencies
-Our implementation works with the packages in the `requirements.txt` file. They can be installed by running:
+Our implementation uses **Jax**, and works with the packages in the `requirements.txt` file. They can be installed by running:
 ```
 pip install -r requirements.txt
 ```
