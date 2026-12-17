@@ -2,7 +2,7 @@
 
 This repository have two variants of our codes:
 
-- In the folder `TDVP_POVM`, one has the standard **POVM+TDVP** approach with positivity not guarantee using and RNN ansatz
+- In the folder `TDVP_POVM`, one has the standard **POVM+TDVP** approach with positivity not guarantee using and RNN ansatz which partially reproduces Reh, Schmitt, Gaerttner, PRL 127, 070402 (2021)
 - In the folder `positive_POVM_TDVP`, we have our newly introduced approach <a href="https://link.aps.org/doi/10.1103/q8p7-k7ms" target="_blank">in our paper</a> that uses **LDPO+POVM+TDVP** approach where posityivity is guarantee by construction using a tensor network.
 
 
