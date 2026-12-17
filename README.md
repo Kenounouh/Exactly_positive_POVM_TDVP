@@ -28,7 +28,13 @@ https://github.com/Kenounouh/Exactly_positive_POVM_TDVP.git
 ```
 
 ## Run
-For simplicity all the NQSs where stored as jupyter notebooks.
+### Step 1 : the run
+```python run_fig3_pos.py --model rnn  --constrain none    --N 10 --K 2 --l 8 --n_samples 2000 --T 20 --out runs/pos_none_N10```
+```python run_fig3_pos.py --model lpdo --N 10 --D 3 --kappa_k 2 --n_samples 2000 --T 20 --out runs/lpdo_N10```
+
+### Step 2 : after each run has finished: the exact positivity check
+```python check_positivity.py runs/pos_none_N10```
+```python check_positivity.py runs/lpdo_N10```
 
 ## Citing
 ```bibtex
